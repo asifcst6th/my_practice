@@ -1,0 +1,17 @@
+import 'dart:io';
+
+main(){
+  print("enter the month number ");
+  int? month = int.parse(stdin.readLineSync()!);
+
+  switch(month){
+    case 12||1||2:
+      print('winter');
+    case 3||4||5:
+      print('Spring');
+    case 6||7||8:
+      print('Summer');
+    case 9||10||11:
+      print("Autumn");
+  }
+}
